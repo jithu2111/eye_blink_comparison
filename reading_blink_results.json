@@ -1,0 +1,15 @@
+{
+    "total_blinks": 1,
+    "duration_seconds": 60,
+    "blinks_per_minute": 24.0,
+    "blinks_per_second": 0.4,
+    "start_time": "2026-02-23 13:09:31",
+    "end_time": "2026-02-23 13:09:32",
+    "scenario": "Reading",
+    "video_path": "document_reading.mov",
+    "video_fps": 30.0,
+    "video_duration": 91.42,
+    "frames_processed": 75,
+    "actual_duration_seconds": 2.5,
+    "processing_time_seconds": 1.6
+}
